@@ -1,0 +1,9 @@
+{
+  "local": {
+    "label": "Local stack",
+    "shop": "http://localhost:8080/",
+    "admin": "http://localhost:8081/admin/",
+    "api": "http://localhost:8082/api",
+    "local_only": true
+  }
+}
